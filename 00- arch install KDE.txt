@@ -1,10 +1,10 @@
-sudo pacman -Rns plasma-browser-integration discover plasma-workspace-wallpapers plasma-vault keepassxc geany sweeper timeshift vim grsync abiword gnumeric filezilla qbittorrent guvcview k3b vokoscreen aisleriot firefox kdeconnect
+sudo pacman -Rns plasma-browser-integration discover plasma-workspace-wallpapers plasma-vault keepassxc geany sweeper timeshift vim grsync abiword gnumeric filezilla qbittorrent guvcview k3b vokoscreen aisleriot 
 
 
 sudo pacman -Syy archlinux-keyring
 
 
-sudo pacman -Syu vivaldi ntfs-3g openssh samba jre25-openjdk krename audacious smplayer handbrake mkvtoolnix-gui mediainfo-gui sshfs fastfetch scrcpy btrfs-assistant telegram-desktop base-devel gnome-disk-utility zram-generator fish steam wine wine-mono winetricks umu-launcher gamemode gamescope mangohud vulkan-tools htop android-tools
+sudo pacman -Syu ntfs-3g openssh samba jre25-openjdk krename audacious smplayer handbrake mkvtoolnix-gui mediainfo-gui sshfs fastfetch scrcpy btrfs-assistant telegram-desktop base-devel gnome-disk-utility zram-generator fish steam wine wine-mono winetricks umu-launcher gamemode gamescope mangohud vulkan-tools htop android-tools
 
 
 sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si
@@ -44,4 +44,3 @@ docker
 docker-compose 
 freerdp
 
-bash <(curl -fsSL https://raw.githubusercontent.com/amir1376/ab-download-manager/master/scripts/install.sh)
