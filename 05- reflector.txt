@@ -1,2 +1,1 @@
-sudo reflector --latest 25 --sort rate --protocol https --save /etc/pacman.d/mirrorlist && sudo pacman -Syy
-
+sudo reflector --country "United States,Mexico,Canada,Puerto Rico" --latest 30 --sort score --protocol https --save /etc/pacman.d/mirrorlist && sudo pacman -Syy
