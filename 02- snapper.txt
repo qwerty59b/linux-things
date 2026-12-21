@@ -1,0 +1,4 @@
+
+sudo pacman -S snapper snap-pac btrfs-assistant
+
+sudo snapper -c root create-config /
