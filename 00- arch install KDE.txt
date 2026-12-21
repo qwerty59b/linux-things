@@ -4,10 +4,10 @@ sudo pacman -Rns plasma-browser-integration discover plasma-workspace-wallpapers
 sudo pacman -Syy archlinux-keyring
 
 
-sudo pacman -Syu ntfs-3g openssh samba jre25-openjdk krename audacious smplayer handbrake mkvtoolnix-gui mediainfo-gui sshfs fastfetch scrcpy btrfs-assistant telegram-desktop base-devel gnome-disk-utility zram-generator fish steam wine wine-mono winetricks umu-launcher gamemode gamescope mangohud vulkan-tools btop android-tools ffmpeg yt-dlp deno gallery-dl python-pipx
+sudo pacman -Syu ntfs-3g openssh samba jre25-openjdk krename audacious smplayer handbrake mkvtoolnix-gui mediainfo-gui sshfs fastfetch scrcpy snapper snap-pac btrfs-assistant telegram-desktop base-devel gnome-disk-utility zram-generator fish steam wine wine-mono winetricks umu-launcher gamemode gamescope mangohud vulkan-tools btop android-tools ffmpeg yt-dlp deno gallery-dl python-pipx
 
 
-yay -S --noconfirm misterdownloadmanager-bin snapper-support faugus-launcher ventoy-bin stacer-bin mangojuice-bin winbox
+yay -S --noconfirm misterdownloadmanager-bin faugus-launcher ventoy-bin stacer-bin mangojuice-bin winbox
 
 
 sudo systemctl stop cups bluetooth ModemManager && sudo systemctl disable cups bluetooth ModemManager
