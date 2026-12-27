@@ -1,3 +1,5 @@
+sudo dpkg add-architecture i386
+
 sudo apt install fish pipx samba openssh-server python3-full default-jre krename audacious smplayer mpv ffmpeg handbrake mkvtoolnix-gui mediainfo-gui steam-installer wine-installer winetricks gamemode vulkan-tools qbittorrent systemd-zram-generator numlockx
 
 
