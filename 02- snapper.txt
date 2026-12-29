@@ -1,4 +1,6 @@
 
-sudo pacman -S snapper snap-pac btrfs-assistant
+sudo pacman -S snapper snap-pac grub-btrfs inotify-tools btrfs-assistant
 
 sudo snapper -c root create-config /
+
+sudo systemctl enable grub-btrfsd && sudo systemctl start --now grub-btrfsd
