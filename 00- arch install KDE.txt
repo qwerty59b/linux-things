@@ -1,10 +1,10 @@
 
 sudo pacman -Syy archlinux-keyring
 
-sudo pacman -Syu ntfs-3g openssh samba krename audacious smplayer handbrake mkvtoolnix-gui mediainfo-gui sshfs fastfetch scrcpy snapper snap-pac grub-btrfs inotify-tools btrfs-assistant telegram-desktop base-devel gnome-disk-utility zram-generator fish steam wine wine-mono winetricks umu-launcher gamemode gamescope mangohud vulkan-tools btop android-tools ffmpeg yt-dlp deno gallery-dl python-pipx
+sudo pacman -Syu ntfs-3g ntfsprogs openssh samba krename audacious smplayer handbrake mkvtoolnix-gui mediainfo-gui sshfs fastfetch scrcpy snapper snap-pac grub-btrfs inotify-tools btrfs-assistant telegram-desktop base-devel gnome-disk-utility zram-generator fish steam wine wine-mono winetricks umu-launcher gamemode gamescope mangohud vulkan-tools btop android-tools ffmpeg yt-dlp deno gallery-dl python-pipx
 
 
-yay -S --noconfirm ventoy-bin mangojuice-bin
+yay -S --noconfirm ventoy-bin
 
 
 ######Opcional########
