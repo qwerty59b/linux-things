@@ -1,0 +1,16 @@
+{
+  "activas": [
+    "~/.local/share/umu",
+    "~/.local/share/TelegramDesktop",
+    "~/.local/share/JDownloader2",
+    "~/.local/share/faugus-launcher",
+    "~/.config/faugus-launcher",
+    "~/.cache/yay",
+    "~/Faugus",
+    "~/.local/share/Steam/compatibilitytools.d"
+  ],
+  "quitadas": [],
+  "destino": "/mnt/hdd1/!! Instaladores/Linux/Software/Backups",
+  "mantener": 1,
+  "_resumen": "8 creados, 0 sin cambios, 0 con avisos, 0 con error"
+}
